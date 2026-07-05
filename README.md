@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Farooq's Kitchen — Premium Restaurant Landing Page
 
 A production-ready, animated single-page restaurant website built with React (Vite), Tailwind CSS, Framer Motion, React Icons, and React Scroll.
@@ -71,3 +72,6 @@ src/
 - All WhatsApp buttons across the site deep-link to `https://wa.me/923250790381` with a pre-filled order message.
 - The Gallery section uses elegant gradient + emoji placeholders since no food photography was supplied — swap in real photos by replacing the placeholder `div` content in `Gallery.jsx` with `<img>` tags.
 - Reduced-motion is respected for accessibility (`prefers-reduced-motion`).
+=======
+# Farooq-s-Kitchen
+>>>>>>> 875e5248e3bde5f9b8dc96c0b7fb8c35992d2fd6
